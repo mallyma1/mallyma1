@@ -15,7 +15,10 @@ Operations and delivery lead in London. I run client delivery for a data vertica
 
 | Repo | What it shows |
 |---|---|
-| [doomtax](https://github.com/mallyma1/doomtax) | A solo ETHGlobal hackathon build (2026) with a "what didn't ship" file and a log of how AI tools were used |
+| [hybrid-search-measured](https://github.com/mallyma1/hybrid-search-measured) | My team's hybrid-search pattern rebuilt on a public finance benchmark (BEIR FiQA, 648 queries): rank fusion lifted nDCG@10 from 0.25 to 0.37 over keyword search, but vectors alone scored 0.40, so fusion has to be measured per corpus |
+| [ops-case-studies](https://github.com/mallyma1/ops-case-studies) | Operations decisions written up one page each: context, problem, what I did, result, evidence and limits |
+| [doomtax](https://github.com/mallyma1/doomtax) | A solo ETHGlobal hackathon build (2026) with a "what didn't ship" file and a log of how AI tools were used. Live at [doomtax.vercel.app](https://doomtax.vercel.app) |
+| [commitolab](https://github.com/mallyma1/commitolab) | Commito, a commitment-tracking prototype built on Replit with its AI agent from written specifications, then cleaned and documented. Browser demo at [commito-demo.vercel.app](https://commito-demo.vercel.app) |
 
 **Before this.** Operations Manager at the Starknet Foundation, where I ran grants operations for 500+ organisations, designed the Foundation's first AML/KYB framework and cut onboarding and reporting cycle times by 33%. Before that, the first UK operations hire at Parity Technologies, where I set up the London office. Finance-trained, with a BSc from the University of York, part-CIMA, PRINCE2 and AgilePM.
 
